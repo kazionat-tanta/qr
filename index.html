@@ -35,10 +35,6 @@
   h1{font-size:26px;line-height:1.28;font-weight:800;letter-spacing:-.2px;
      background:linear-gradient(180deg,#ffffff,#c9d7e8);
      -webkit-background-clip:text;background-clip:text;color:transparent}
-  .label{display:flex;align-items:center;gap:9px;margin:0 0 12px;padding:0 4px;
-    font-size:12.5px;font-weight:800;letter-spacing:.6px;color:#93a6bf}
-  .label::before{content:"";width:18px;height:3px;border-radius:3px;
-    background:linear-gradient(90deg,var(--orange2),var(--orange))}
   .stack{display:flex;flex-direction:column;gap:16px}
   .card,.block{
     background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
@@ -126,10 +122,29 @@
   <h1>شركة الفواكه و نوفا فيلم</h1>
 </header>
 
-<section class="stack" aria-label="المنصات">
-  <p class="label">المنصات</p>
+<section class="promo" aria-label="انت مسحت الـQR">
+  <svg class="spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M3 12h3M18 12h3M4.9 19.1L7 17M17 7l2.1-2.1"/><circle cx="12" cy="12" r="3.2"/></svg>
+  <p class="promo-title">انت مسحت الـQR عشان تدعمنا</p>
+  <p>يلا اعمل متابعة وثبت تطبيق كازيونات عشان تستفيد بكل عروضنا</p>
+  <p>وكمان تابع حسابنا على تيكتوك واستمتع بنصائح وتجارب عملية من قلب شركة الفواكه</p>
+</section>
 
-  <a class="card kz" href="https://kazionat.onrender.com" target="_blank" rel="noopener">
+<section class="stack" aria-label="المنصات">
+
+<a class="card tt" href="https://www.tiktok.com/@user101669267" target="_blank" rel="noopener">
+    <div class="head">
+      <span class="ico" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="#fff"><path d="M16.6 5.82a5.4 5.4 0 0 1-1.15-2.9h-3.1v11.2a2.55 2.55 0 1 1-1.82-2.44V8.5a5.62 5.62 0 1 0 4.92 5.57V9.4a8.4 8.4 0 0 0 4.05 1.03V7.35a5.3 5.3 0 0 1-2.9-1.53z"/></svg>
+      </span>
+      <div class="txt">
+        <h2>تابع شركة الفواكه</h2>
+        <span class="sub">فيديوهات شغل ومشاكل الشركات.. بطريقة الفواكه</span>
+      </div>
+    </div>
+    <span class="btn">متابعة على تيك توك</span>
+  </a>
+
+<a class="card kz" href="https://kazionat.onrender.com" target="_blank" rel="noopener">
     <div class="head">
       <span class="ico" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16l-1.2-3.2A1.4 1.4 0 0 0 17.5 4h-11a1.4 1.4 0 0 0-1.3.8L4 8z"/><path d="M5 8v10.2c0 .9.7 1.8 1.7 1.8h10.6c1 0 1.7-.9 1.7-1.8V8"/><path d="M9.5 20v-5.5h5V20"/></svg>
@@ -150,20 +165,7 @@
     <p class="note">أول فتح ممكن ياخد من ٣٠ لـ٥٠ ثانية، استنى الموقع يفتح.</p>
   </a>
 
-  <a class="card tt" href="https://www.tiktok.com/@user101669267" target="_blank" rel="noopener">
-    <div class="head">
-      <span class="ico" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="#fff"><path d="M16.6 5.82a5.4 5.4 0 0 1-1.15-2.9h-3.1v11.2a2.55 2.55 0 1 1-1.82-2.44V8.5a5.62 5.62 0 1 0 4.92 5.57V9.4a8.4 8.4 0 0 0 4.05 1.03V7.35a5.3 5.3 0 0 1-2.9-1.53z"/></svg>
-      </span>
-      <div class="txt">
-        <h2>تابع شركة الفواكه</h2>
-        <span class="sub">فيديوهات شغل ومشاكل الشركات.. بطريقة الفواكه</span>
-      </div>
-    </div>
-    <span class="btn">متابعة على تيك توك</span>
-  </a>
-
-  <a class="card yt" href="https://www.youtube.com/@novafilm2000?sub_confirmation=1" target="_blank" rel="noopener">
+<a class="card yt" href="https://www.youtube.com/@novafilm2000?sub_confirmation=1" target="_blank" rel="noopener">
     <div class="head">
       <span class="ico" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="#fff"><path d="M21.6 7.2a2.6 2.6 0 0 0-1.83-1.84C18.14 4.93 12 4.93 12 4.93s-6.14 0-7.77.43A2.6 2.6 0 0 0 2.4 7.2 27.2 27.2 0 0 0 2 12a27.2 27.2 0 0 0 .4 4.8 2.6 2.6 0 0 0 1.83 1.84c1.63.43 7.77.43 7.77.43s6.14 0 7.77-.43a2.6 2.6 0 0 0 1.83-1.84A27.2 27.2 0 0 0 22 12a27.2 27.2 0 0 0-.4-4.8zM10 15.2V8.8L15.5 12 10 15.2z"/></svg>
@@ -175,34 +177,6 @@
     </div>
     <span class="btn">اشترك على يوتيوب</span>
   </a>
-</section>
-
-<section class="promo" aria-label="رسالتنا">
-  <svg class="spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M3 12h3M18 12h3M4.9 19.1L7 17M17 7l2.1-2.1"/><circle cx="12" cy="12" r="3.2"/></svg>
-  <p class="promo-title">انت مسحت الـQR عشان تدعمنا</p>
-  <p>يلا اعمل متابعة وثبت تطبيق كازيونات عشان تستفيد بكل عروضنا</p>
-  <p>وكمان تابع حسابنا على تيكتوك واستمتع بنصائح وتجارب عملية من قلب شركة الفواكه</p>
-</section>
-
-<section class="block" aria-label="تعريف شركة الفواكه">
-  <div class="head">
-    <span class="ico" aria-hidden="true">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8.5c0-2.5 1.6-4.5 4.5-4.5 0 2.9-1.8 4.5-4.5 4.5z"/><path d="M12 8.5C12 5.5 10 4 7.5 4 7.5 7 9.5 8.5 12 8.5z"/><path d="M12 8.5v2"/><path d="M12 10.5c3.6 0 6 2.2 6 5.3S15.5 21 12 21s-6-2.1-6-5.2 2.4-5.3 6-5.3z"/></svg>
-    </span>
-    <h2>تعريف شركة الفواكه</h2>
-  </div>
-  <p>هنقولك نصائح عملية و حلول للمشاكل اللي بنقابلها في شغلنا علي طريقة شركة الفواكه</p>
-</section>
-
-<section class="block" aria-label="تعريف نوفا فيلم">
-  <div class="head">
-    <span class="ico" aria-hidden="true">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 9.5h18M7.5 5l2 4.5M12 5l2 4.5M16.5 5l2 4.5"/><path d="M10 13.2v3.6l3.2-1.8z" fill="currentColor" stroke="none"/></svg>
-    </span>
-    <h2>تعريف نوفا فيلم</h2>
-  </div>
-  <p>محتوي متنوع</p>
-  <p>و قريبا هتلاقي عليها دروس خصوصيه مجانيه لكل صفوف المرحلة الابتدائيه و الاعداديه</p>
 </section>
 
 <section class="block" aria-label="شارك الصفحة">
